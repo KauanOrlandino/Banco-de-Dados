@@ -1,0 +1,89 @@
+1- O que é Tabela? A tabela organiza as informações sobre um assunto específico exemplo: clientes ou produtos, que são estruturadas em linhas e colunas.
+
+2- O que é Coluna? É avertical da tabela. Ela define o tipo de informação que será guardada ali, como o "Nome", "E-mail" ou "Preço".
+
+3- O que é Tupla? É o termo técnico para uma linha de tabela. Ela representa um registro único de dados combinados.
+
+4- O que é Registro? É a horizontal da tabela que contém dados específicos de um único item (por exemplo: a linha que contém o nome "Kauan" a idade "16" e o e-mail "kauan123@email.com").
+
+5- O que é Chave Primária (PK - Primay Key)? É o identificador único de uma linha na tabela. Ela garante que nenhum registro seja igual a outro e nunca pode se repetir (como o CPF de uma pessoa ou o ID de um produto).
+
+6- O que é Chave Estrangeira (FK - Foreign Key)? É o que conecta duas tabelas. É quando a Chave Primária de uma tabela "viaja" para outra tabela para criar um vínculo entre elas (por exemplo, colocar o ID do Cliente dentro da tabela de pedidos para saber quem comprou).
+
+7- Com base no que foi estudado na aula de hoje, monte um cenário de exemplo demonstrando um modelo relacional com no mínimo 5 tabelas e relações:
+
+Clientes:                                                                     
+
+┌────────────┬────────────┬────────────┬────────────────────────┐             
+│     ID     │    NOME    │    IDADE   │         EMAIL          │
+├────────────┼────────────┼────────────┼────────────────────────┤
+│     1      │   Carlos   │     18     │   carlos@email.com     │
+├────────────┼────────────┼────────────┼────────────────────────┤
+│     2      │   Daniel   │     16     │   daniel@email.com     │
+├────────────┼────────────┼────────────┼────────────────────────┤
+│     3      │    Ana     │     20     │   ana@email.com        │
+├────────────┼────────────┼────────────┼────────────────────────┤
+│     4      │    Davi    │     31     │   davi@email.com       │
+
+
+  Cursos Técnicos:
+
+┌────────────┬──────────────────────────────┬────────────┬────────────────────────┐
+│     ID     │            CURSO             │   DURAÇÃO  │      INSTITUIÇÃO       │
+├────────────┼──────────────────────────────┼────────────┼────────────────────────┤
+│     1      │ Técnico em Desenvolvimento   │    1200h    │       SENAI           │
+│            │ de Sistemas                  │            │                        │
+├────────────┼──────────────────────────────┼────────────┼────────────────────────┤
+│     2      │ Técnico em Automação         │   1360h    │        SENAI           │
+│            │ Industrial                   │            │                        │
+├────────────┼──────────────────────────────┼────────────┼────────────────────────┤
+│     3      │ Técnico em Eletrotécnica     │   1500h    │        SENAI           │
+├────────────┼──────────────────────────────┼────────────┼────────────────────────┤
+│     4      │ Técnico em Eletrônica        │   1400h    │        SENAI           │
+└────────────┴──────────────────────────────┴────────────┴────────────────────────┘
+
+
+Professores: 
+
+┌────────────┬──────────────────────────────┬────────────┬────────────────────────┐
+│     ID     │            NOME              │   IDADE    │       DISCIPLINA       │
+├────────────┼──────────────────────────────┼────────────┼────────────────────────┤
+│     1      │ Carlos Silva                 │     35      │            1          │
+├────────────┼──────────────────────────────┼────────────┼────────────────────────┤
+│     2      │ Ana Oliveira                 │     29      │            2          │
+├────────────┼──────────────────────────────┼────────────┼────────────────────────┤
+│     3      │ João Santos                  │     42     │             3          │
+├────────────┼──────────────────────────────┼────────────┼────────────────────────┤
+│     4      │ Mariana Costa                │     31     │             4          │
+└────────────┴──────────────────────────────┴────────────┴────────────────────────┘
+
+
+Disciplinas:
+
+┌────────────┬──────────────────────────────┬────────────┬────────────────────────┐
+│     ID     │           DISCIPLINA         │ CARGA HOR. │         PROFESSOR      │
+├────────────┼──────────────────────────────┼────────────┼────────────────────────┤
+│     1      │ Matemática                   │    80h     │             1          │
+├────────────┼──────────────────────────────┼────────────┼────────────────────────┤
+│     2      │ Português                    │    60h     │             2          │
+├────────────┼──────────────────────────────┼────────────┼────────────────────────┤
+│     3      │ Programação                  │    100h    │             3          │
+├────────────┼──────────────────────────────┼────────────┼────────────────────────┤
+│     4      │ Eletrônica                   │    80h     │             4         │
+└────────────┴──────────────────────────────┴────────────┴────────────────────────┘
+
+
+Matrículas:
+
+┌────────────┬────────────┬──────────────────────────────┬──────────────┐
+│     ID     │  ID ALUNO  │            CURSO             │     DATA     │
+├────────────┼────────────┼──────────────────────────────┼──────────────┤
+│     1      │     1      │             1                │  01/02/2026  │
+│            │            │                              │              │
+├────────────┼────────────┼──────────────────────────────┼──────────────┤
+│     2      │     2      │             2                │  03/02/2026  │
+│            │            │                              │              │
+├────────────┼────────────┼──────────────────────────────┼──────────────┤
+│     3      │     3      │             3                │  05/02/2026  │
+├────────────┼────────────┼──────────────────────────────┼──────────────┤
+│     4      │     4      │             4                │  07/02/2026  │
